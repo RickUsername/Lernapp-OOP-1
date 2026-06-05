@@ -1,0 +1,7 @@
+# Urheberrechtlich geschütztes Quellmaterial nicht committen
+*.pdf
+CSHP05E.pdf
+# Rohextrakte / Zwischenstände
+*.txt
+extract*/
+pages*/
